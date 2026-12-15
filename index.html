@@ -3,94 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>HOSDesk — Baixar</title>
-  <meta name="description" content="Baixe o HOSDesk para receber suporte remoto da HOS.">
-  <link rel="icon" type="image/png" href="data:image/png;base64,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">
-  <style>
-    :root {
-      --bg: #f3f3f5; --card: #ffffff; --line: rgba(9,9,11,.09);
-      --text: #18181b; --muted: #52525b; --dim: #8e8e96;
-      --brand: #db4536; --brand-hi: #c43a2b; --soft: rgba(219,69,54,.09); --ink: #b9311f;
-      --warn-bg: rgba(245,158,11,.10); --warn: #92400e; --warn-strong: #78350f;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0c0c0e; --card: #151518; --line: rgba(255,255,255,.07);
-        --text: #f4f4f5; --muted: #a1a1aa; --dim: #71717a;
-        --soft: rgba(219,69,54,.15); --ink: #f2897d;
-        --warn-bg: rgba(245,158,11,.08); --warn: #fde68a; --warn-strong: #fbbf24;
-      }
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0; min-height: 100vh; background: var(--bg); color: var(--text);
-      font: 16px/1.55 "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
-      display: flex; align-items: center; justify-content: center; padding: 32px 16px;
-    }
-    main { width: 100%; max-width: 540px; }
-    .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
-    .brand img { width: 52px; height: 52px; }
-    h1 { margin: 0; font-size: 24px; letter-spacing: -.02em; }
-    h1 span { color: var(--brand); }
-    .sub { margin: 0; color: var(--dim); font-size: 14px; }
-    .card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 28px; box-shadow: 0 20px 50px rgba(0,0,0,.08); }
-    .card h2 { margin: 0 0 6px; font-size: 20px; }
-    .card p { margin: 0; color: var(--muted); font-size: 14px; }
-    .btn {
-      margin-top: 22px; display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%;
-      padding: 16px; border-radius: 14px; background: var(--brand); color: #fff; font-weight: 700; font-size: 17px;
-      text-decoration: none; box-shadow: 0 10px 26px rgba(219,69,54,.28); transition: background .15s, transform .1s;
-    }
-    .btn:hover { background: var(--brand-hi); }
-    .btn:active { transform: scale(.99); }
-    .meta { margin-top: 10px; text-align: center; color: var(--dim); font-size: 12px; }
-    ol { margin: 24px 0 0; padding: 0; list-style: none; display: grid; gap: 14px; }
-    li { display: flex; gap: 12px; font-size: 14px; color: var(--muted); }
-    li b { color: var(--text); font-weight: 600; }
-    .n { flex: none; width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; background: var(--soft); color: var(--ink); font-weight: 700; font-size: 13px; }
-    .warn { margin-top: 22px; padding: 14px 16px; border-radius: 14px; font-size: 13px; color: var(--warn); background: var(--warn-bg); border: 1px solid rgba(245,158,11,.22); }
-    .warn strong { color: var(--warn-strong); }
-    .alt { margin-top: 18px; text-align: center; font-size: 13px; color: var(--dim); }
-    .alt a { color: var(--ink); font-weight: 600; text-decoration: none; }
-    .alt a:hover { text-decoration: underline; }
-    footer { margin-top: 20px; text-align: center; color: var(--dim); font-size: 12px; }
-  </style>
+  <title>HOSDesk</title>
+  <meta http-equiv="refresh" content="0; url=https://hossistemas.github.io/">
+  <link rel="canonical" href="https://hossistemas.github.io/">
 </head>
-<body>
-  <main>
-    <div class="brand">
-      <img src="data:image/png;base64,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" alt="">
-      <div>
-        <h1>HOS<span>Desk</span></h1>
-        <p class="sub">Suporte remoto da HOS · Software para Farmácias</p>
-      </div>
-    </div>
-
-    <section class="card">
-      <h2>Receber suporte remoto</h2>
-      <p>Baixe e abra o HOSDesk. Você vê e aprova cada acesso, e pode encerrar quando quiser.</p>
-
-      <a class="btn" href="https://github.com/hossistemas/HOSDesk-releases/releases/latest/download/HOSDesk-Cliente.exe">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
-        Baixar HOSDesk
-      </a>
-      <div class="meta">Windows 10 e 11 · cerca de 8 MB · não precisa instalar</div>
-
-      <ol>
-        <li><span class="n">1</span><span><b>Abra o arquivo baixado</b> (HOSDesk-Cliente.exe).</span></li>
-        <li><span class="n">2</span><span>Passe o <b>ID</b> e a <b>senha</b> que aparecem para o atendente da HOS.</span></li>
-        <li><span class="n">3</span><span>Quando aparecer o <b>pedido de acesso</b>, confira o nome e clique em <b>Aceitar</b>.</span></li>
-      </ol>
-
-      <div class="warn">
-        <strong>Apareceu "O Windows protegeu o computador"?</strong><br>
-        Clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>.<br>
-        <strong>Importante:</strong> só aceite acesso se você pediu suporte à HOS. Nunca aceite por ligação ou mensagem inesperada.
-      </div>
-    </section>
-
-    <p class="alt">É atendente da HOS? <a href="https://github.com/hossistemas/HOSDesk-releases/releases/latest/download/HOSDesk-Setup.exe">Baixar o instalador completo</a></p>
-    <footer>HOSDesk · conexão direta e criptografada</footer>
-  </main>
-</body>
+<body><p>Redirecionando para <a href="https://hossistemas.github.io/">hossistemas.github.io</a>…</p></body>
 </html>
